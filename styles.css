@@ -474,6 +474,10 @@ details[open] {
   border-color: rgba(166, 90, 51, 0.22);
 }
 
+.drawer.is-pulse {
+  box-shadow: 0 0 0 1px rgba(166, 90, 51, 0.12), var(--shadow);
+}
+
 @media (max-width: 920px) {
   .hero-grid,
   .section-head,
