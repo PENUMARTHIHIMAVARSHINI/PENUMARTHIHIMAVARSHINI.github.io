@@ -12,135 +12,209 @@
 </head>
 <body>
   <div class="page-shell">
+    <div class="grain"></div>
     <div class="ambient ambient-left"></div>
     <div class="ambient ambient-right"></div>
 
     <header class="topbar">
       <a class="brand" href="#home">Penumarthi Himavarshini</a>
       <nav class="topnav" aria-label="Primary">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
+        <a href="#archive">Archive</a>
+        <a href="#notes">Notes</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
     <main id="home">
       <section class="hero reveal">
-        <p class="eyebrow">Portfolio / Field Notes / 2026</p>
+        <div class="hero-topline">
+          <p class="eyebrow">Archive No. 06 / Personal portfolio / 2026</p>
+          <p class="hero-tag">Open the drawers. Read the labels. Pull the work into view.</p>
+        </div>
         <div class="hero-grid">
           <div>
-            <h1>Creative systems, clear interfaces, and work that feels considered.</h1>
+            <h1>A quiet archive of work, built to be explored.</h1>
           </div>
           <div class="hero-copy">
             <p>
-              I design and build digital experiences with a calm structure, a sharp eye for detail,
-              and just enough personality to feel memorable without slowing anything down.
+              This portfolio is designed like a digital archive cabinet: each project is a drawer,
+              each skill a labeled tab, and each interaction reveals just enough to invite curiosity.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#work">See selected work</a>
-              <a class="button button-ghost" href="#contact">Get in touch</a>
+              <a class="button button-primary" href="#archive">Open archive</a>
+              <a class="button button-ghost" href="#contact">Start a conversation</a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="stats reveal" aria-label="Highlights">
+      <section class="rail reveal" aria-label="Quick profile">
         <article>
-          <span>01</span>
-          <p>Focused on minimal layouts, readable hierarchy, and quick-loading front ends.</p>
+          <p class="rail-label">Focus</p>
+          <p>Minimal interfaces, thoughtful systems, and elegant motion with a light footprint.</p>
         </article>
         <article>
-          <span>02</span>
-          <p>Comfortable shaping product pages, brand sites, and small interactive moments.</p>
+          <p class="rail-label">Strengths</p>
+          <p>Front-end structure, visual hierarchy, responsive design, and clear interaction cues.</p>
         </article>
         <article>
-          <span>03</span>
-          <p>Prefers one strong concept over decorative noise, with purposeful motion only.</p>
+          <p class="rail-label">Style</p>
+          <p>Professional, experimental, and concise with one warm accent and generous whitespace.</p>
         </article>
       </section>
 
-      <section id="work" class="section reveal">
+      <section id="archive" class="section reveal">
         <div class="section-head">
-          <p class="section-label">Selected Work</p>
-          <p class="section-note">A few compact case studies presented like annotated entries.</p>
+          <p class="section-label">Archive</p>
+          <p class="section-note">Five drawers, each with a compact summary and a small reveal when opened.</p>
         </div>
 
-        <div class="cards">
-          <article class="card">
-            <p class="card-kicker">Interface concept</p>
-            <h2>Editorial product landing page</h2>
-            <p>
-              A clean layout with strong typography, restrained color, and a modular content rhythm
-              built for clarity and conversion.
-            </p>
-            <ul>
-              <li>Layout system</li>
-              <li>Responsive sections</li>
-              <li>Fast CSS-only motion</li>
-            </ul>
-          </article>
+        <div class="archive-layout">
+          <aside class="navigator" aria-label="Archive index">
+            <a href="#drawer-01">01 Design systems</a>
+            <a href="#drawer-02">02 Product pages</a>
+            <a href="#drawer-03">03 Research notes</a>
+            <a href="#drawer-04">04 Experiments</a>
+            <a href="#drawer-05">05 Contact</a>
+          </aside>
 
-          <article class="card">
-            <p class="card-kicker">Brand system</p>
-            <h2>Visual identity for a small studio</h2>
-            <p>
-              A simple, confident presentation language using whitespace, measured spacing, and a
-              restrained accent palette to keep the focus on the work.
-            </p>
-            <ul>
-              <li>Typography direction</li>
-              <li>Color tokens</li>
-              <li>Reusable components</li>
-            </ul>
-          </article>
+          <div class="drawers">
+            <details class="drawer" id="drawer-01" open>
+              <summary>
+                <span class="drawer-number">01</span>
+                <span class="drawer-title">Design systems that keep projects coherent</span>
+                <span class="drawer-state">Open</span>
+              </summary>
+              <div class="drawer-body">
+                <p>
+                  Building visual structure from a small set of rules: type, spacing, color, and a
+                  clear rhythm that scales across devices.
+                </p>
+                <div class="drawer-meta">
+                  <span>Tokens</span>
+                  <span>Components</span>
+                  <span>Responsive behavior</span>
+                </div>
+              </div>
+            </details>
 
-          <article class="card">
-            <p class="card-kicker">Interactive detail</p>
-            <h2>Subtle motion layer</h2>
-            <p>
-              A lightweight hover and scroll reveal system that adds texture without pulling attention
-              away from the content.
-            </p>
-            <ul>
-              <li>Small transitions</li>
-              <li>Scroll reveal</li>
-              <li>Low overhead</li>
-            </ul>
-          </article>
+            <details class="drawer" id="drawer-02">
+              <summary>
+                <span class="drawer-number">02</span>
+                <span class="drawer-title">Product pages with direct, readable hierarchy</span>
+                <span class="drawer-state">Open</span>
+              </summary>
+              <div class="drawer-body">
+                <p>
+                  Making the important things obvious first: what it is, why it matters, and how the
+                  page guides attention without shouting.
+                </p>
+                <div class="drawer-meta">
+                  <span>Landing pages</span>
+                  <span>Conversion focus</span>
+                  <span>Fast load</span>
+                </div>
+              </div>
+            </details>
+
+            <details class="drawer" id="drawer-03">
+              <summary>
+                <span class="drawer-number">03</span>
+                <span class="drawer-title">Research notes turned into understandable stories</span>
+                <span class="drawer-state">Open</span>
+              </summary>
+              <div class="drawer-body">
+                <p>
+                  Translating complexity into structure so the page feels exploratory, but never
+                  confusing.
+                </p>
+                <div class="drawer-meta">
+                  <span>Insight mapping</span>
+                  <span>Story flow</span>
+                  <span>Clarity first</span>
+                </div>
+              </div>
+            </details>
+
+            <details class="drawer" id="drawer-04">
+              <summary>
+                <span class="drawer-number">04</span>
+                <span class="drawer-title">Small experiments with intentional motion</span>
+                <span class="drawer-state">Open</span>
+              </summary>
+              <div class="drawer-body">
+                <p>
+                  Subtle hover states, restrained reveal transitions, and interactions that reward
+                  discovery without feeling gimmicky.
+                </p>
+                <div class="drawer-meta">
+                  <span>Hover detail</span>
+                  <span>Scroll reveal</span>
+                  <span>Low overhead</span>
+                </div>
+              </div>
+            </details>
+
+            <details class="drawer" id="drawer-05">
+              <summary>
+                <span class="drawer-number">05</span>
+                <span class="drawer-title">A direct way to reach me</span>
+                <span class="drawer-state">Open</span>
+              </summary>
+              <div class="drawer-body">
+                <p>
+                  Available for design, front-end, and creative web work where the result should feel
+                  composed, fast, and a little unexpected.
+                </p>
+                <div class="drawer-meta">
+                  <span><a href="mailto:hello@example.com">hello@example.com</a></span>
+                  <span><a href="#contact">More details</a></span>
+                </div>
+              </div>
+            </details>
+          </div>
         </div>
       </section>
 
-      <section id="about" class="section split reveal">
-        <div>
-          <p class="section-label">About</p>
-          <h2>A portfolio that reads like a notebook page, not a template.</h2>
+      <section id="notes" class="section notes reveal">
+        <div class="section-head">
+          <p class="section-label">Notes</p>
+          <p class="section-note">A compact statement of what this portfolio is trying to do.</p>
         </div>
-        <div class="about-copy">
-          <p>
-            This site uses one central idea: a curated field-notes aesthetic. It keeps the structure
-            simple, the typography expressive, and the interaction design intentionally quiet.
-          </p>
-          <p>
-            The result is a personal site that feels distinct at a glance, but stays fast, readable,
-            and easy to maintain.
-          </p>
+        <div class="notes-grid">
+          <article>
+            <h2>One concept, consistently applied.</h2>
+            <p>
+              The archive cabinet idea gives the site a clear mental model, so visitors can explore
+              without needing instructions.
+            </p>
+          </article>
+          <article>
+            <h2>Professional first, curious second.</h2>
+            <p>
+              Minimal composition and restrained colors keep the experience polished while the drawer
+              behavior adds a subtle sense of discovery.
+            </p>
+          </article>
         </div>
       </section>
 
       <section id="contact" class="section contact reveal">
-        <p class="section-label">Contact</p>
         <div class="contact-panel">
           <div>
-            <h2>Let’s build something focused and memorable.</h2>
-            <p>Open to design, front-end work, and creative web experiments.</p>
+            <p class="section-label">Contact</p>
+            <h2>Open to work that needs clarity, taste, and a distinctive digital presence.</h2>
           </div>
-          <a class="button button-primary" href="mailto:hello@example.com">hello@example.com</a>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:hello@example.com">hello@example.com</a>
+            <p>Replace this with your real email, links, and project details when ready.</p>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>Designed with whitespace, structure, and a single accent tone.</p>
+      <p>Designed as a quiet archive with one warm accent.</p>
       <p>© 2026 Penumarthi Himavarshini</p>
     </footer>
   </div>

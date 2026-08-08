@@ -1,4 +1,5 @@
 const reveals = document.querySelectorAll('.reveal');
+const drawers = document.querySelectorAll('.drawer');
 
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(
@@ -17,3 +18,15 @@ if ('IntersectionObserver' in window) {
 } else {
   reveals.forEach((section) => section.classList.add('is-visible'));
 }
+
+drawers.forEach((drawer) => {
+  drawer.addEventListener('toggle', () => {
+    if (drawer.open) {
+      drawers.forEach((otherDrawer) => {
+        if (otherDrawer !== drawer) {
+          otherDrawer.open = false;
+        }
+      });
+    }
+  });
+});
