@@ -106,6 +106,12 @@ button{font:inherit;color:inherit}
 .v .k{font:500 13px "DM Mono",monospace;color:var(--pink);margin-bottom:10px;display:block}
 .v .lead{font-size:clamp(17px,1.7vw,19px);color:#efe4ff;max-width:62ch}
 .v .dim{color:#c3b4dd;max-width:62ch}
+.ab{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}
+@media(min-width:760px){.ab{grid-template-columns:minmax(0,1fr) minmax(0,220px)}}
+.cover{margin:6px 0 0;justify-self:center;width:min(220px,70%);background:#fff8fb;padding:10px 10px 12px;border-radius:14px;transform:rotate(2deg);box-shadow:0 18px 30px -12px rgba(0,0,0,.6)}
+.cover img{display:block;width:100%;height:auto;border-radius:8px}
+.cover figcaption{font:500 12px "DM Mono",monospace;color:var(--plum);margin-top:8px;text-align:center}
+@media(max-width:759px){.cover{order:-1;width:min(180px,55%)}}
 .hn{font:800 clamp(44px,7.5vw,96px)/.92 Unbounded,sans-serif;color:#fff;letter-spacing:-.02em;margin:4px 0 14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .chips span{padding:6px 12px;border-radius:99px;border:1.5px solid #6b5a8c;font-size:14px;color:#efe4ff}
@@ -174,7 +180,9 @@ const MIN=87.5,MAX=108;
 const P=[
  {n:'Dementia detection from speech',k:'Research',c:'#f9d5e3',d:'Multimodal prototypical few-shot learning that spots signs of dementia in voice recordings. Accepted at AAIC 2026.',t:['Speech','Few-shot','PyTorch'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/Dementia-'},
  {n:'Multimodal speech research',k:'Research',c:'#e2d7f7',d:'PyTorch models for speech research, with ablation studies on text-only and behavioural features.',t:['PyTorch','Ablations'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/Speech-Processing-Journal-Project'},
- {n:'OCR for low-resource Dogri',k:'Research',c:'#fbd9df',d:'Deep learning OCR for Dogri on a newly created dataset; published at an international conference.',t:['Vision','OCR','Attention']},
+ {n:'OCR for low-resource Dogri',k:'Research',c:'#fbd9df',d:'The first OCR dataset for Dogri, with attention-based CRNN models that cut the character error rate.',t:['CRNN','OCR','Attention'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/OCR-Dogri'},
+ {n:'Job recommendation and skill gaps',k:'Systems',c:'#f3d9ef',d:'Recommends jobs, internships and learning paths from a resume and live job data, on pipelines built with FastAPI, Kafka, Spark, PostgreSQL, Redis and Elasticsearch.',t:['Kafka','Spark','FastAPI'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/MOGU'},
+ {n:'SAM: student management',k:'Systems',c:'#e0e6fb',d:'A student services platform in Flutter and Firebase that automates approvals, evaluations, documents and notifications. Built in an Agile Scrum team.',t:['Flutter','Firebase','Scrum'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/SAM-Student-Automation-Manager'},
  {n:'Auralize: Text to Tune',k:'Machine learning',c:'#d9cdf5',d:'Turns text descriptions into melodies and genre-specific music, with SVM genre classification and adaptive noise filtering.',t:['GenAI','Audio','SVM'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/Auralize-Text-to-Tune'},
  {n:'EchoVision',k:'Machine learning',c:'#d8e4f7',d:'Real-time object detection with voice assistance, helping visually impaired users move more independently.',t:['Object detection','Speech']},
  {n:'Resume screening with NLP',k:'Machine learning',c:'#fde2ea',d:'Screens resumes automatically using natural language processing.',t:['NLP','Python'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/ResumeScreeningUsingNLP'},
@@ -183,27 +191,32 @@ const P=[
  {n:'ARP spoofing defence',k:'Systems',c:'#efd9f2',d:'Detects and prevents man-in-the-middle attacks on a local network, using Ettercap.',t:['Security','Networking']},
  {n:'Urban pathfinding',k:'Systems',c:'#dcd6f7',d:'AI agents that optimise route planning across a dynamic, graph-based cityscape.',t:['Graphs','Agents']}
 ];
-const A=[['First Rank, Academic Excellence','Amrita Vishwa Vidyapeetham, Bengaluru · 2024–25'],['AAIC 2026 poster accepted','Dementia detection from speech · London'],['Overall Champions, Inter-Department','Vice Captain of the AI department team · 2025–26'],['Throwball (Women), 1st place','Inter-Department · 2025–26'],['Yoga, 1st place','Inter-Department · 2025–26'],['Google Student Ambassador Program','Game On: Imagine the Impossible · 2026']];
-const C=['Cisco AI Technical Practitioner','IBM Generative AI in Action','Google Cloud Cybersecurity','Cisco Introduction to Data Science','IBM Getting Started with AI','IBM Web Development Fundamentals'];
-const SK=['Python','Java','JavaScript','SQL','PyTorch','TensorFlow','scikit-learn','OpenCV','Hugging Face','Speech processing','Few-shot learning','Computer vision','OCR','NLP','Pandas','Spark','Kafka','AWS','Docker'];
+const A=[['First Rank, Academic Excellence','Amrita Vishwa Vidyapeetham, Bengaluru · 2024–25'],['AAIC 2026 poster accepted','Dementia detection from speech · London'],['Overall Champions, Inter-Department','Vice Captain of the AI department team · 2025–26'],['Throwball (Women), 1st place','Inter-Department · 2025–26'],['Yoga, 1st place','Inter-Department · 2025–26'],['Hackathons','Adobe India Hackathon · Flipkart Runway Season 5 · Guidewire']];
+const C=['Google Cloud Cybersecurity','AWS Cloud Foundations','Cisco AI Technical Practitioner','IBM Generative AI in Action','MathWorks: Machine Learning with MATLAB','MathWorks: Computer Vision, Deep Learning and Image Processing Onramps'];
+const SK=['Python','Java','JavaScript','SQL','PostgreSQL','MongoDB','FastAPI','Flutter','Firebase','PyTorch','TensorFlow','scikit-learn','OpenCV','Hugging Face','Speech processing','Few-shot learning','Computer vision','OCR','NLP','Pandas','Spark','Kafka','AWS','Docker'];
 
 const S=[
- {f:88.4,id:'about',n:'About',h:()=>`<div class="v"><span class="k">88.4 · on air from Bengaluru</span><div class="hn">Hima<br>Varshini</div>
+ {f:88.4,id:'about',n:'About',h:()=>`<div class="v"><div class="ab"><div><span class="k">88.4 · on air from Bengaluru</span><div class="hn">Hima<br>Varshini</div>
   <p class="lead">AI &amp; data engineer who turns speech, images and data into systems people can trust. Final-year B.Tech in Artificial Intelligence at Amrita Vishwa Vidyapeetham, ex-Data Engineering Intern at Fidelity Investments, and co-author of research accepted at AAIC 2026.</p>
-  <div class="chips"><span>B.Tech AI · Amrita · 2027</span><span>Ex-Data Engineering Intern · Fidelity</span><span>Open to roles</span></div>
-  <div class="st4"><div><b>1st</b><span>Rank, academic excellence 2024–25</span></div><div><b>2</b><span>Research papers</span></div><div><b>AAIC</b><span>2026 poster, London</span></div><div><b>10</b><span>Projects on tape</span></div></div>
+  <div class="chips"><span>B.Tech AI · Amrita · 2027</span><span>Ex-Data Engineering Intern · Fidelity</span><span>Open to roles</span></div><a class="go" href="https://penumarthihimavarshini.github.io/Penumarthi_Hima_Varshini_Resume.pdf">Download CV ↓</a><a class="go alt" href="#contact">Get in touch</a></div>
+  <figure class="cover"><img src="hima.jpg" alt="Portrait of Penumarthi Hima Varshini" width="336" height="420"><figcaption>▶ now playing · Hima Varshini</figcaption></figure></div>
+  <div class="st4"><div><b>1st</b><span>Rank, academic excellence 2024–25</span></div><div><b>9.34</b><span>CGPA, B.Tech CSE (AI)</span></div><div><b>AAIC</b><span>2026 poster, London</span></div><div><b>3</b><span>Papers on IEEE Xplore &amp; Springer</span></div></div>
   <p class="dim" style="margin-top:16px">I value clarity, correctness and learning deeply. Off the keyboard: Class Representative and throwball player. Turn the knob to explore →</p></div>`},
  {f:91.2,id:'experience',n:'Experience',h:()=>`<div class="v"><span class="k">91.2 · broadcast log</span><h2>Where I've worked</h2><div class="log">
-  <article><div class="w">Jun – Aug 2026</div><div><h3>Data Engineering Intern</h3><div class="o">Fidelity Investments · LEAP programme, FIN Fusion team</div><p>Owned a real business problem end to end: scoping it, exploring approaches, then building, testing and refining a solution for the team.</p></div></article>
+  <article><div class="w">Jun – Aug 2026</div><div><h3>Data Engineering Intern</h3><div class="o">Fidelity Investments · LEAP programme, FIN Fusion team</div><p>Built <b>OCI AutoLoader</b>, a Python utility that automates test-data setup for OCI deliveries, turning a 2–3 day manual process into an automated workflow. It handles SFTP file retrieval, configurable validation, PostgreSQL clean-up, AWS S3/Glue integration, workflow monitoring and automated Excel and email reports.</p></div></article>
   <article><div class="w">Jul 2025 – Aug 2026</div><div><h3>Vice President</h3><div class="o">NSDC AVV-B · Prachodana, technical wing of Amritadhara</div><p>Led the National Student Data Corps chapter at the Bengaluru campus, planning and running technical events.</p></div></article>
-  <article><div class="w">Ongoing</div><div><h3>Class Representative</h3><div class="o">Amrita Vishwa Vidyapeetham</div><p>The link between my class and the faculty.</p></div></article></div>
+  <article><div class="w">Ongoing</div><div><h3>Placement Preparation Committee</h3><div class="o">Amrita School of Engineering, Bengaluru</div><p>Conduct mock interviews and resume review sessions for fellow students. Also a Class Representative, and an executive of the sports, drama and yoga clubs.</p></div></article></div>
   <div class="sub">Education</div><div class="log">
-  <article><div class="w">2023 – 2027</div><div><h3>B.Tech, Artificial Intelligence</h3><div class="o">Amrita Vishwa Vidyapeetham, Bengaluru · First Rank 2024–25</div></div></article>
+  <article><div class="w">2023 – 2027</div><div><h3>B.Tech, Artificial Intelligence</h3><div class="o">Amrita Vishwa Vidyapeetham, Bengaluru · CGPA 9.34/10 · First Rank 2024–25</div></div></article>
   <article><div class="w">2021 – 2023</div><div><h3>Senior Secondary · 87.6%</h3><div class="o">Subha Niketan School</div></div></article>
   <article><div class="w">Until 2021</div><div><h3>Secondary · 94.8%</h3><div class="o">Subha Niketan School</div></div></article></div></div>`},
  {f:94.7,id:'research',n:'Research',h:()=>`<div class="v"><span class="k">94.7 · research hour</span><h2>On air: my research</h2>
   <div class="paper"><span class="lamp"><i></i>AAIC 2026 · London</span><h3>Multimodal Prototypical Few-shot Learning for Dementia Detection From Speech Signal</h3><p>Accepted for an in-person poster at the Alzheimer's Association International Conference 2026; the abstract is to appear in the online supplement of <i>Alzheimer's &amp; Dementia</i>, a Q1 journal in clinical neurology. Few-shot learning lets the model generalise to new patients from only a few recordings.</p><p style="color:#c3b4dd;font-size:14px">Vishwa G, Penumarthi Hima Varshini, Chunduri Yoshitha, Debanjali Bhattacharya</p></div>
-  <div class="paper"><span class="lamp"><i></i>Peer reviewed</span><h3>Exploring OCR for the Low-Resource Dogri Language: A Deep Learning Approach Enabled by Comprehensive Dataset Creation</h3><p>Presented at an international conference. A deep learning OCR system for Dogri, built on a newly created dataset, to help preserve an under-represented regional language.</p></div></div>`},
+  <div class="paper"><span class="lamp"><i></i>Published · 2025</span><h3>Three peer-reviewed papers</h3>
+  <p><a href="https://ieeexplore.ieee.org/abstract/document/11188166" style="color:#fff"><i>Understanding Question Complexity with Transformer-Based Code Representations</i></a> · NMITCON 2025, IEEE Xplore</p>
+  <p><a href="https://ieeexplore.ieee.org/abstract/document/10969403" style="color:#fff"><i>EchoVision: Real-Time Object Detection and Voice Assistance for the Visually Impaired</i></a> · ISACC 2025, IEEE Xplore</p>
+  <p><a href="https://doi.org/10.1007/978-3-031-97709-1_17" style="color:#fff"><i>Optimized Pathfinding for Urban Navigation in Dynamic Cityscapes with Graph-Based Frameworks</i></a> · ICIACS 2025, Springer</p></div>
+  <div class="paper"><span class="lamp"><i></i>Research project · Dec 2025</span><h3>Exploring OCR for the Low-Resource Dogri Language: A Deep Learning Approach Enabled by Comprehensive Dataset Creation and Systematic Evaluation</h3><p>Created the first OCR dataset for Dogri and built attention-based CRNN models for text recognition, lowering the character error rate to help preserve a low-resource language.</p></div></div>`},
  {f:98.1,id:'projects',n:'Tapes',h:()=>`<div class="v"><span class="k">98.1 · the tape deck</span><h2>Load a tape</h2><p class="dim">Pick a cassette from the shelf to play it in the deck.</p>
   <div class="deck"><div class="player"><div class="slot" id="slot">Deck empty: choose a tape →</div><div class="info" id="info"></div></div>
   <div><div class="shelf-h">The shelf · ${P.length} tapes</div><div class="shelf" id="shelf">${P.map((p,i)=>`<button class="tp" type="button" id="tp${i}" data-i="${i}" aria-pressed="false" style="background:${p.c}"><small>${i%2?'SIDE B':'SIDE A'} · ${esc(p.k)}</small><b>${esc(p.n)}</b></button>`).join('')}</div></div></div></div>`},
@@ -212,7 +225,7 @@ const S=[
   <div class="sub">Frequencies I work on</div><div class="tags">${SK.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`},
  {f:105.3,id:'contact',n:'Contact',h:()=>`<div class="v"><span class="k">105.3 · request line open</span><h2>Let's build something useful</h2><p class="lead">Open to AI and data engineering roles, internships and research collaborations. Email is the fastest way to reach me.</p>
   <div class="mail">himapenumarthi@gmail.com</div>
-  <button class="go" id="copy" type="button">Copy email</button><a class="go alt" href="mailto:himapenumarthi@gmail.com">Write an email</a><a class="go alt" href="https://www.linkedin.com/in/penumarthi-hima-varshini/">LinkedIn ↗</a><a class="go alt" href="https://github.com/PENUMARTHIHIMAVARSHINI">GitHub ↗</a>
+  <button class="go" id="copy" type="button">Copy email</button><a class="go alt" href="https://penumarthihimavarshini.github.io/Penumarthi_Hima_Varshini_Resume.pdf">Download CV ↓</a><a class="go alt" href="mailto:himapenumarthi@gmail.com">Write an email</a><a class="go alt" href="https://www.linkedin.com/in/penumarthi-hima-varshini/">LinkedIn ↗</a><a class="go alt" href="https://github.com/PENUMARTHIHIMAVARSHINI">GitHub ↗</a>
   <p class="dim" style="margin-top:22px">© 2026 Penumarthi Hima Varshini · Bengaluru, India. Signing off from HIMA FM.</p></div>`}
 ];
 
