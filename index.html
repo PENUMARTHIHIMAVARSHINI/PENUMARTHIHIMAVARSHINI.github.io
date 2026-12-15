@@ -1,224 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A minimal, creative portfolio website for Penumarthi Himavarshini." />
-  <title>Penumarthi Himavarshini | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hima Varshini portfolio</title>
+<meta name="claude:search" content="An interactive portfolio built as a radio you play: turn a tuning knob, press preset buttons or use the arrow keys to move between stations for about, experience, research, projects, achievements and contact, with static noise between stations. Projects are cassette tapes you load into a deck to play their details. Soft lavender and baby pink casing around a deep plum glowing screen. Also known as a developer portfolio, resume website or personal homepage.">
+<meta name="description" content="Penumarthi Hima Varshini: AI and data engineering student at Amrita Vishwa Vidyapeetham, ex-data engineering intern at Fidelity Investments, researcher in speech-based dementia detection.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbeff5,#160f1f);--case:light-dark(#ddd1f5,#3a2e52);--case2:light-dark(#cdbdee,#2f2543);--plum:#2d2340;--ink:light-dark(#2d2340,#f4ecf8);--soft:light-dark(#6a5a86,#c9bbe0);--pink:#f6b8d1;--rose:#e889b2;--glow:#ffe1ee;--lav:#cfc0f2;--mut:#a594c6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(circle at 15% 10%,light-dark(#efe4ff,#251a35),transparent 45%),radial-gradient(circle at 90% 90%,light-dark(#ffe0ec,#2a1626),transparent 45%),var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"DM Sans",sans-serif;line-height:1.08;margin:0}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit}
+.f{font-family:"DM Mono",ui-monospace,monospace}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <div class="page-shell">
-    <div class="grain"></div>
-    <div class="ambient ambient-left"></div>
-    <div class="ambient ambient-right"></div>
 
-    <header class="topbar">
-      <a class="brand" href="#home">Penumarthi Himavarshini</a>
-      <nav class="topnav" aria-label="Primary">
-        <a href="#archive">Archive</a>
-        <a href="#notes">Notes</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main id="home">
-      <section class="hero reveal">
-        <div class="hero-topline">
-          <p class="eyebrow">Archive No. 06 / Personal portfolio / 2026</p>
-          <p class="hero-tag">Open the drawers. Read the labels. Pull the work into view.</p>
-        </div>
-        <div class="hero-grid">
-          <div>
-            <h1>A quiet archive of work, built to be explored.</h1>
-          </div>
-          <div class="hero-copy">
-            <p>
-              This portfolio is designed like a digital archive cabinet: each project is a drawer,
-              each skill a labeled tab, and each interaction reveals just enough to invite curiosity.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#archive">Open archive</a>
-              <a class="button button-ghost" href="#contact">Start a conversation</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="rail reveal" aria-label="Quick profile">
-        <article>
-          <p class="rail-label">Focus</p>
-          <p>Minimal interfaces, thoughtful systems, and elegant motion with a light footprint.</p>
-        </article>
-        <article>
-          <p class="rail-label">Strengths</p>
-          <p>Front-end structure, visual hierarchy, responsive design, and clear interaction cues.</p>
-        </article>
-        <article>
-          <p class="rail-label">Style</p>
-          <p>Professional, experimental, and concise with one warm accent and generous whitespace.</p>
-        </article>
-      </section>
-
-      <section id="archive" class="section reveal">
-        <div class="section-head">
-          <p class="section-label">Archive</p>
-          <p class="section-note">Five drawers, each with a compact summary and a small reveal when opened.</p>
-        </div>
-
-        <div class="archive-layout">
-          <aside class="navigator" aria-label="Archive index">
-            <a href="#drawer-01">01 Design systems</a>
-            <a href="#drawer-02">02 Product pages</a>
-            <a href="#drawer-03">03 Research notes</a>
-            <a href="#drawer-04">04 Experiments</a>
-            <a href="#drawer-05">05 Contact</a>
-          </aside>
-
-          <div class="drawers">
-            <details class="drawer" id="drawer-01" open>
-              <summary>
-                <span class="drawer-number">01</span>
-                <span class="drawer-title">Design systems that keep projects coherent</span>
-                <span class="drawer-state">Open</span>
-              </summary>
-              <div class="drawer-body">
-                <p>
-                  Building visual structure from a small set of rules: type, spacing, color, and a
-                  clear rhythm that scales across devices.
-                </p>
-                <div class="drawer-meta">
-                  <span>Tokens</span>
-                  <span>Components</span>
-                  <span>Responsive behavior</span>
-                </div>
-              </div>
-            </details>
-
-            <details class="drawer" id="drawer-02">
-              <summary>
-                <span class="drawer-number">02</span>
-                <span class="drawer-title">Product pages with direct, readable hierarchy</span>
-                <span class="drawer-state">Open</span>
-              </summary>
-              <div class="drawer-body">
-                <p>
-                  Making the important things obvious first: what it is, why it matters, and how the
-                  page guides attention without shouting.
-                </p>
-                <div class="drawer-meta">
-                  <span>Landing pages</span>
-                  <span>Conversion focus</span>
-                  <span>Fast load</span>
-                </div>
-              </div>
-            </details>
-
-            <details class="drawer" id="drawer-03">
-              <summary>
-                <span class="drawer-number">03</span>
-                <span class="drawer-title">Research notes turned into understandable stories</span>
-                <span class="drawer-state">Open</span>
-              </summary>
-              <div class="drawer-body">
-                <p>
-                  Translating complexity into structure so the page feels exploratory, but never
-                  confusing.
-                </p>
-                <div class="drawer-meta">
-                  <span>Insight mapping</span>
-                  <span>Story flow</span>
-                  <span>Clarity first</span>
-                </div>
-              </div>
-            </details>
-
-            <details class="drawer" id="drawer-04">
-              <summary>
-                <span class="drawer-number">04</span>
-                <span class="drawer-title">Small experiments with intentional motion</span>
-                <span class="drawer-state">Open</span>
-              </summary>
-              <div class="drawer-body">
-                <p>
-                  Subtle hover states, restrained reveal transitions, and interactions that reward
-                  discovery without feeling gimmicky.
-                </p>
-                <div class="drawer-meta">
-                  <span>Hover detail</span>
-                  <span>Scroll reveal</span>
-                  <span>Low overhead</span>
-                </div>
-              </div>
-            </details>
-
-            <details class="drawer" id="drawer-05">
-              <summary>
-                <span class="drawer-number">05</span>
-                <span class="drawer-title">A direct way to reach me</span>
-                <span class="drawer-state">Open</span>
-              </summary>
-              <div class="drawer-body">
-                <p>
-                  Available for design, front-end, and creative web work where the result should feel
-                  composed, fast, and a little unexpected.
-                </p>
-                <div class="drawer-meta">
-                  <span><a href="mailto:hello@example.com">hello@example.com</a></span>
-                  <span><a href="#contact">More details</a></span>
-                </div>
-              </div>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <section id="notes" class="section notes reveal">
-        <div class="section-head">
-          <p class="section-label">Notes</p>
-          <p class="section-note">A compact statement of what this portfolio is trying to do.</p>
-        </div>
-        <div class="notes-grid">
-          <article>
-            <h2>One concept, consistently applied.</h2>
-            <p>
-              The archive cabinet idea gives the site a clear mental model, so visitors can explore
-              without needing instructions.
-            </p>
-          </article>
-          <article>
-            <h2>Professional first, curious second.</h2>
-            <p>
-              Minimal composition and restrained colors keep the experience polished while the drawer
-              behavior adds a subtle sense of discovery.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="section contact reveal">
-        <div class="contact-panel">
-          <div>
-            <p class="section-label">Contact</p>
-            <h2>Open to work that needs clarity, taste, and a distinctive digital presence.</h2>
-          </div>
-          <div class="contact-actions">
-            <a class="button button-primary" href="mailto:hello@example.com">hello@example.com</a>
-            <p>Replace this with your real email, links, and project details when ready.</p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p>Designed as a quiet archive with one warm accent.</p>
-      <p>© 2026 Penumarthi Himavarshini</p>
-    </footer>
+<style>
+.stage{min-height:100%;display:grid;place-items:center;padding:clamp(12px,3vw,32px)}
+.radio{width:min(1180px,100%);background:linear-gradient(180deg,var(--case),var(--case2));border-radius:clamp(22px,3vw,38px);padding:clamp(14px,2.2vw,26px);box-shadow:0 2px 0 rgba(255,255,255,.6) inset,0 30px 60px -20px rgba(80,50,120,.35),0 0 0 1px rgba(45,35,64,.08);display:grid;gap:clamp(12px,1.8vw,20px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:980px){.radio{grid-template-columns:minmax(0,1fr) 300px;height:min(780px,calc(100vh - 64px))}}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;grid-column:1/-1}
+.brand{display:flex;align-items:center;gap:12px}
+.brand b{font:800 clamp(17px,2vw,22px) Unbounded,sans-serif;color:var(--plum)}
+.led{width:11px;height:11px;border-radius:50%;background:#7a6a96;box-shadow:inset 0 1px 2px rgba(0,0,0,.4)}
+.led.on{background:#ff7fb0;box-shadow:0 0 10px #ff7fb0}
+.grille{flex:1;height:22px;max-width:360px;background:radial-gradient(circle,rgba(45,35,64,.28) 2px,transparent 2.6px) 0 0/10px 10px;border-radius:8px}
+.snd{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--plum);background:transparent;color:var(--plum);font-weight:700;font-size:14px;cursor:pointer}
+.snd[aria-pressed=true]{background:var(--plum);color:var(--glow)}
+</style>
+<div class="stage">
+<main class="radio" id="radio">
+  <div class="bar">
+    <div class="brand"><span class="led" id="led"></span><b>HIMA FM</b></div>
+    <div class="grille" aria-hidden="true"></div>
+    <button class="snd" id="snd" type="button" aria-pressed="false">Sound off</button>
   </div>
 
-  <script src="script.js"></script>
+<style>
+.screen{position:relative;background:var(--plum);border-radius:clamp(16px,2vw,26px);box-shadow:inset 0 0 0 6px #241b35,inset 0 10px 40px rgba(0,0,0,.45);color:var(--glow);overflow:hidden;height:58vh;min-height:380px;display:flex;flex-direction:column}
+@media(min-width:980px){.screen{height:auto;min-height:0}}
+.readout{display:flex;justify-content:space-between;gap:10px;padding:16px clamp(18px,3vw,32px) 0;font:500 13px "DM Mono",monospace;color:var(--mut)}
+.readout b{color:var(--pink);font-weight:500}
+.sig{display:inline-flex;gap:2px;align-items:flex-end;margin-left:8px;vertical-align:-2px}
+.sig i{width:4px;background:#5d4d7c;border-radius:1px}
+.sig i.on{background:var(--pink)}
+#view{flex:1;overflow-y:auto;padding:clamp(18px,3vw,34px);padding-top:14px;transition:opacity .25s,filter .25s;scrollbar-color:#5d4d7c transparent}
+#noise{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;image-rendering:pixelated;mix-blend-mode:screen;transition:opacity .15s}
+.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}
+.search{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;opacity:0;font:700 clamp(16px,2vw,22px) Unbounded,sans-serif;color:var(--glow);text-shadow:0 0 12px #000;transition:opacity .15s}
+</style>
+  <section class="screen" aria-live="polite">
+    <div class="readout"><span><b id="fq">88.4</b> FM · <span id="sn">About</span></span><span>signal<span class="sig" id="sig"><i style="height:5px"></i><i style="height:8px"></i><i style="height:11px"></i><i style="height:14px"></i></span></span></div>
+    <div id="view"></div>
+    <canvas id="noise" width="160" height="100"></canvas>
+    <div class="scan"></div>
+    <div class="search" id="search">tuning…</div>
+  </section>
+
+<style>
+.panel{display:grid;gap:16px;align-content:start}
+@media(min-width:980px){.panel{grid-template-rows:auto auto 1fr auto}}
+.scale{position:relative;height:64px;background:#241b35;border-radius:14px;overflow:hidden;box-shadow:inset 0 2px 8px rgba(0,0,0,.5)}
+.scale::before{content:"";position:absolute;inset:8px 10px auto;height:12px;background:repeating-linear-gradient(90deg,#6b5a8c 0 1px,transparent 1px 8px)}
+.scale a{position:absolute;bottom:8px;transform:translateX(-50%);font:500 11px "DM Mono",monospace;color:#a594c6;text-decoration:none;padding:4px 2px}
+.scale a.on{color:var(--pink)}
+.needle{position:absolute;top:4px;bottom:4px;width:3px;border-radius:2px;background:var(--pink);box-shadow:0 0 12px var(--pink);transform:translateX(-50%)}
+.knobwrap{display:grid;justify-items:center;align-content:center;gap:12px;padding:6px 0}
+.knob{width:clamp(130px,30vw,170px);aspect-ratio:1;border-radius:50%;background:conic-gradient(from 0deg,#efe7ff,#cbb9ee,#efe7ff,#cbb9ee,#efe7ff);box-shadow:0 12px 24px -8px rgba(60,30,90,.55),inset 0 -6px 12px rgba(80,50,120,.25),inset 0 4px 8px rgba(255,255,255,.8);position:relative;cursor:grab;touch-action:none;border:0}
+.knob:active{cursor:grabbing}
+.knob::before{content:"";position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff,#e5dafb 60%,#cdbdee);box-shadow:inset 0 2px 4px rgba(255,255,255,.9),0 2px 6px rgba(60,30,90,.25)}
+.knob span{position:absolute;left:50%;top:8%;width:6px;height:22%;margin-left:-3px;border-radius:3px;background:var(--rose);transform-origin:50% 190%}
+.knobwrap small{font-size:13px;color:var(--soft);text-align:center}
+.presets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.presets button{min-height:56px;border-radius:14px;border:0;background:linear-gradient(180deg,#f7f2ff,#e2d6fa);box-shadow:0 4px 0 #b8a5e2,0 6px 10px -4px rgba(60,30,90,.3);cursor:pointer;display:grid;place-items:center;line-height:1.15;padding:6px;color:var(--plum)}
+.presets button b{font:800 15px Unbounded,sans-serif}
+.presets button span{font-size:12px}
+.presets button:active,.presets button.on{transform:translateY(3px);box-shadow:0 1px 0 #b8a5e2;background:linear-gradient(180deg,#ffe3ef,#f6c4d9)}
+.keys{font-size:13px;color:var(--soft);text-align:center;margin:0}
+@media(hover:none){.keys{display:none}}
+</style>
+  <aside class="panel">
+    <nav class="scale" id="scale" aria-label="Stations"><div class="needle" id="needle"></div></nav>
+    <div class="presets" id="presets"></div>
+    <div class="knobwrap">
+      <button class="knob" id="knob" type="button" role="slider" aria-label="Tuning knob" aria-valuemin="87.5" aria-valuemax="108" aria-valuenow="88.4"><span id="pt"></span></button>
+      <small>Drag or scroll the knob to tune</small>
+    </div>
+    <p class="keys">Keys: ← → to tune · 1–6 for presets</p>
+  </aside>
+</main>
+</div>
+
+<style>
+.v h2{font-size:clamp(26px,3.4vw,40px);color:#fff;margin-bottom:6px}
+.v .k{font:500 13px "DM Mono",monospace;color:var(--pink);margin-bottom:10px;display:block}
+.v .lead{font-size:clamp(17px,1.7vw,19px);color:#efe4ff;max-width:62ch}
+.v .dim{color:#c3b4dd;max-width:62ch}
+.hn{font:800 clamp(44px,7.5vw,96px)/.92 Unbounded,sans-serif;color:#fff;letter-spacing:-.02em;margin:4px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chips span{padding:6px 12px;border-radius:99px;border:1.5px solid #6b5a8c;font-size:14px;color:#efe4ff}
+.st4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-top:18px}
+.st4 div{background:#3a2e52;border-radius:16px;padding:14px}
+.st4 b{display:block;font:800 26px/1 Unbounded,sans-serif;color:var(--pink);margin-bottom:6px}
+.st4 span{font-size:14px;color:#c3b4dd}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:var(--pink);color:var(--plum);font-weight:700;border:0;cursor:pointer;text-decoration:none;margin:6px 8px 0 0}
+.go.alt{background:transparent;color:var(--glow);border:1.5px solid #6b5a8c}
+.log{display:grid;margin-top:14px}
+.log article{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #4a3c65}
+@media(max-width:600px){.log article{grid-template-columns:minmax(0,1fr);gap:4px}}
+.log .w{font:500 13px "DM Mono",monospace;color:var(--pink);padding-top:3px}
+.log h3{font-size:18px;color:#fff}
+.log .o{color:#c3b4dd;font-size:14px;margin:3px 0 6px}
+.log p{color:#dcd0ef;font-size:15px;margin:0}
+.paper{background:#3a2e52;border-radius:18px;padding:18px 20px;margin-top:14px}
+.paper .lamp{display:inline-flex;align-items:center;gap:7px;background:var(--rose);color:var(--plum);font:700 12px Unbounded,sans-serif;padding:5px 10px;border-radius:8px;margin-bottom:10px}
+.paper .lamp i{width:7px;height:7px;border-radius:50%;background:#fff;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.2}}
+.paper h3{font-size:clamp(16px,1.6vw,19px);line-height:1.3;color:#fff;margin-bottom:8px}
+.paper p{color:#dcd0ef;font-size:15px;margin:0 0 6px}
+.chart{display:grid;margin-top:8px}
+.chart div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;padding:11px 0;border-top:1px solid #4a3c65}
+.chart em{font:800 22px Unbounded,sans-serif;font-style:normal;color:var(--pink)}
+.chart b{display:block;color:#fff;font-weight:700}
+.chart span{font-size:14px;color:#c3b4dd}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:8px;background:#3a2e52;color:#efe4ff}
+.sub{font:700 15px Unbounded,sans-serif;color:var(--lav);margin:22px 0 8px}
+.mail{font:700 clamp(17px,2.4vw,26px) Unbounded,sans-serif;color:#fff;overflow-wrap:anywhere;margin:14px 0}
+</style>
+
+<style>
+.deck{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:6px}
+@media(min-width:760px){.deck{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.player{background:#241b35;border-radius:20px;padding:16px;display:grid;gap:12px;align-content:start}
+.slot{background:#3a2e52;border-radius:14px;padding:12px;min-height:150px;display:grid;place-items:center;color:#a594c6;font-size:14px;text-align:center}
+.cas{width:100%;border-radius:12px;padding:10px 12px 12px;color:var(--plum);animation:ins .45s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes ins{from{transform:translateY(-40px);opacity:0}}
+.cas .lt{display:flex;justify-content:space-between;font:500 11px "DM Mono",monospace;opacity:.75}
+.cas h3{font-size:16px;margin:4px 0 8px}
+.win{display:flex;align-items:center;justify-content:space-between;background:#33284a;border-radius:24px;padding:6px 14px}
+.reel{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle,#33284a 0 4px,#fbeef5 5px 7px,#33284a 8px 10px,#8f7fb0 11px);position:relative}
+.reel::before,.reel::after{content:"";position:absolute;inset:14px 3px;background:#33284a;border-radius:2px}
+.reel::after{transform:rotate(60deg)}
+.playing .reel{animation:spin 1.3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.win s{flex:1;height:6px;margin:0 10px;background:#594a75;border-radius:3px}
+.info p{color:#dcd0ef;font-size:15px;margin:0 0 8px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px;align-content:start}
+.tp{border:0;border-radius:12px;padding:10px;text-align:left;cursor:pointer;display:grid;gap:6px;color:var(--plum);min-height:84px;box-shadow:0 4px 0 rgba(0,0,0,.25);transition:transform .15s}
+.tp:hover{transform:translateY(-3px) rotate(-1deg)}
+.tp[aria-pressed=true]{outline:3px solid #fff;outline-offset:2px}
+.tp small{font:500 11px "DM Mono",monospace;opacity:.7}
+.tp b{font-size:14px;line-height:1.2}
+.shelf-h{font:500 13px "DM Mono",monospace;color:#a594c6;margin-bottom:8px}
+</style>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MIN=87.5,MAX=108;
+
+/* ---------- content ---------- */
+const P=[
+ {n:'Dementia detection from speech',k:'Research',c:'#f9d5e3',d:'Multimodal prototypical few-shot learning that spots signs of dementia in voice recordings. Accepted at AAIC 2026.',t:['Speech','Few-shot','PyTorch'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/Dementia-'},
+ {n:'Multimodal speech research',k:'Research',c:'#e2d7f7',d:'PyTorch models for speech research, with ablation studies on text-only and behavioural features.',t:['PyTorch','Ablations'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/Speech-Processing-Journal-Project'},
+ {n:'OCR for low-resource Dogri',k:'Research',c:'#fbd9df',d:'Deep learning OCR for Dogri on a newly created dataset; published at an international conference.',t:['Vision','OCR','Attention']},
+ {n:'Auralize: Text to Tune',k:'Machine learning',c:'#d9cdf5',d:'Turns text descriptions into melodies and genre-specific music, with SVM genre classification and adaptive noise filtering.',t:['GenAI','Audio','SVM'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/Auralize-Text-to-Tune'},
+ {n:'EchoVision',k:'Machine learning',c:'#d8e4f7',d:'Real-time object detection with voice assistance, helping visually impaired users move more independently.',t:['Object detection','Speech']},
+ {n:'Resume screening with NLP',k:'Machine learning',c:'#fde2ea',d:'Screens resumes automatically using natural language processing.',t:['NLP','Python'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/ResumeScreeningUsingNLP'},
+ {n:'OptiPrem',k:'Systems',c:'#e8dcf8',d:'AI-powered parametric insurance for gig workers: real-time disruption triggers, automatic payouts, dynamic premiums and fraud checks. Built for the Guidewire hackathon.',t:['FinTech','Risk models']},
+ {n:'Parametric curve recovery',k:'Systems',c:'#f7d0e0',d:'Recovers the hidden parameters θ, M and X of a parametric curve from 1,500 sampled points by optimisation.',t:['Optimisation','Python'],u:'https://github.com/PENUMARTHIHIMAVARSHINI/Flam_AI_R-D_Assignment'},
+ {n:'ARP spoofing defence',k:'Systems',c:'#efd9f2',d:'Detects and prevents man-in-the-middle attacks on a local network, using Ettercap.',t:['Security','Networking']},
+ {n:'Urban pathfinding',k:'Systems',c:'#dcd6f7',d:'AI agents that optimise route planning across a dynamic, graph-based cityscape.',t:['Graphs','Agents']}
+];
+const A=[['First Rank, Academic Excellence','Amrita Vishwa Vidyapeetham, Bengaluru · 2024–25'],['AAIC 2026 poster accepted','Dementia detection from speech · London'],['Overall Champions, Inter-Department','Vice Captain of the AI department team · 2025–26'],['Throwball (Women), 1st place','Inter-Department · 2025–26'],['Yoga, 1st place','Inter-Department · 2025–26'],['Google Student Ambassador Program','Game On: Imagine the Impossible · 2026']];
+const C=['Cisco AI Technical Practitioner','IBM Generative AI in Action','Google Cloud Cybersecurity','Cisco Introduction to Data Science','IBM Getting Started with AI','IBM Web Development Fundamentals'];
+const SK=['Python','Java','JavaScript','SQL','PyTorch','TensorFlow','scikit-learn','OpenCV','Hugging Face','Speech processing','Few-shot learning','Computer vision','OCR','NLP','Pandas','Spark','Kafka','AWS','Docker'];
+
+const S=[
+ {f:88.4,id:'about',n:'About',h:()=>`<div class="v"><span class="k">88.4 · on air from Bengaluru</span><div class="hn">Hima<br>Varshini</div>
+  <p class="lead">AI &amp; data engineer who turns speech, images and data into systems people can trust. Final-year B.Tech in Artificial Intelligence at Amrita Vishwa Vidyapeetham, ex-Data Engineering Intern at Fidelity Investments, and co-author of research accepted at AAIC 2026.</p>
+  <div class="chips"><span>B.Tech AI · Amrita · 2027</span><span>Ex-Data Engineering Intern · Fidelity</span><span>Open to roles</span></div>
+  <div class="st4"><div><b>1st</b><span>Rank, academic excellence 2024–25</span></div><div><b>2</b><span>Research papers</span></div><div><b>AAIC</b><span>2026 poster, London</span></div><div><b>10</b><span>Projects on tape</span></div></div>
+  <p class="dim" style="margin-top:16px">I value clarity, correctness and learning deeply. Off the keyboard: Class Representative and throwball player. Turn the knob to explore →</p></div>`},
+ {f:91.2,id:'experience',n:'Experience',h:()=>`<div class="v"><span class="k">91.2 · broadcast log</span><h2>Where I've worked</h2><div class="log">
+  <article><div class="w">Jun – Aug 2026</div><div><h3>Data Engineering Intern</h3><div class="o">Fidelity Investments · LEAP programme, FIN Fusion team</div><p>Owned a real business problem end to end: scoping it, exploring approaches, then building, testing and refining a solution for the team.</p></div></article>
+  <article><div class="w">Jul 2025 – Aug 2026</div><div><h3>Vice President</h3><div class="o">NSDC AVV-B · Prachodana, technical wing of Amritadhara</div><p>Led the National Student Data Corps chapter at the Bengaluru campus, planning and running technical events.</p></div></article>
+  <article><div class="w">Ongoing</div><div><h3>Class Representative</h3><div class="o">Amrita Vishwa Vidyapeetham</div><p>The link between my class and the faculty.</p></div></article></div>
+  <div class="sub">Education</div><div class="log">
+  <article><div class="w">2023 – 2027</div><div><h3>B.Tech, Artificial Intelligence</h3><div class="o">Amrita Vishwa Vidyapeetham, Bengaluru · First Rank 2024–25</div></div></article>
+  <article><div class="w">2021 – 2023</div><div><h3>Senior Secondary · 87.6%</h3><div class="o">Subha Niketan School</div></div></article>
+  <article><div class="w">Until 2021</div><div><h3>Secondary · 94.8%</h3><div class="o">Subha Niketan School</div></div></article></div></div>`},
+ {f:94.7,id:'research',n:'Research',h:()=>`<div class="v"><span class="k">94.7 · research hour</span><h2>On air: my research</h2>
+  <div class="paper"><span class="lamp"><i></i>AAIC 2026 · London</span><h3>Multimodal Prototypical Few-shot Learning for Dementia Detection From Speech Signal</h3><p>Accepted for an in-person poster at the Alzheimer's Association International Conference 2026; the abstract is to appear in the online supplement of <i>Alzheimer's &amp; Dementia</i>, a Q1 journal in clinical neurology. Few-shot learning lets the model generalise to new patients from only a few recordings.</p><p style="color:#c3b4dd;font-size:14px">Vishwa G, Penumarthi Hima Varshini, Chunduri Yoshitha, Debanjali Bhattacharya</p></div>
+  <div class="paper"><span class="lamp"><i></i>Peer reviewed</span><h3>Exploring OCR for the Low-Resource Dogri Language: A Deep Learning Approach Enabled by Comprehensive Dataset Creation</h3><p>Presented at an international conference. A deep learning OCR system for Dogri, built on a newly created dataset, to help preserve an under-represented regional language.</p></div></div>`},
+ {f:98.1,id:'projects',n:'Tapes',h:()=>`<div class="v"><span class="k">98.1 · the tape deck</span><h2>Load a tape</h2><p class="dim">Pick a cassette from the shelf to play it in the deck.</p>
+  <div class="deck"><div class="player"><div class="slot" id="slot">Deck empty: choose a tape →</div><div class="info" id="info"></div></div>
+  <div><div class="shelf-h">The shelf · ${P.length} tapes</div><div class="shelf" id="shelf">${P.map((p,i)=>`<button class="tp" type="button" id="tp${i}" data-i="${i}" aria-pressed="false" style="background:${p.c}"><small>${i%2?'SIDE B':'SIDE A'} · ${esc(p.k)}</small><b>${esc(p.n)}</b></button>`).join('')}</div></div></div></div>`},
+ {f:101.5,id:'charts',n:'Charts',h:()=>`<div class="v"><span class="k">101.5 · top of the charts</span><h2>Achievements</h2><div class="chart">${A.map(([b,s],i)=>`<div><em>#${i+1}</em><p style="margin:0"><b>${esc(b)}</b><span>${esc(s)}</span></p></div>`).join('')}</div>
+  <div class="sub">Certifications</div><div class="tags">${C.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+  <div class="sub">Frequencies I work on</div><div class="tags">${SK.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`},
+ {f:105.3,id:'contact',n:'Contact',h:()=>`<div class="v"><span class="k">105.3 · request line open</span><h2>Let's build something useful</h2><p class="lead">Open to AI and data engineering roles, internships and research collaborations. Email is the fastest way to reach me.</p>
+  <div class="mail">himapenumarthi@gmail.com</div>
+  <button class="go" id="copy" type="button">Copy email</button><a class="go alt" href="mailto:himapenumarthi@gmail.com">Write an email</a><a class="go alt" href="https://www.linkedin.com/in/penumarthi-hima-varshini/">LinkedIn ↗</a><a class="go alt" href="https://github.com/PENUMARTHIHIMAVARSHINI">GitHub ↗</a>
+  <p class="dim" style="margin-top:22px">© 2026 Penumarthi Hima Varshini · Bengaluru, India. Signing off from HIMA FM.</p></div>`}
+];
+
+/* ---------- elements ---------- */
+const $=id=>document.getElementById(id);
+const view=$('view'),noise=$('noise'),srch=$('search'),fq=$('fq'),sn=$('sn'),sig=[...$('sig').children],needle=$('needle'),knob=$('knob'),pt=$('pt'),led=$('led'),scale=$('scale'),pre=$('presets');
+const pct=f=>4+(f-MIN)/(MAX-MIN)*92;
+scale.insertAdjacentHTML('beforeend',S.map((s,i)=>`<a href="#${s.id}" data-i="${i}" style="left:${pct(s.f)}%">${s.f}</a>`).join(''));
+pre.innerHTML=S.map((s,i)=>`<button type="button" id="pre${i}" data-i="${i}"><b>${i+1}</b><span>${s.n}</span></button>`).join('');
+
+/* ---------- audio ---------- */
+let ac=null,ng=null,soundOn=false;
+const initAudio=()=>{if(ac)return;try{ac=new (window.AudioContext||window.webkitAudioContext)();const len=ac.sampleRate*2,buf=ac.createBuffer(1,len,ac.sampleRate),d=buf.getChannelData(0);for(let i=0;i<len;i++)d[i]=Math.random()*2-1;const src=ac.createBufferSource();src.buffer=buf;src.loop=true;const bp=ac.createBiquadFilter();bp.type='bandpass';bp.frequency.value=1800;bp.Q.value=.6;ng=ac.createGain();ng.gain.value=0;src.connect(bp).connect(ng).connect(ac.destination);src.start()}catch(e){ac=null}};
+const chime=()=>{if(!ac||!soundOn)return;const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=880;g.gain.setValueAtTime(0,ac.currentTime);g.gain.linearRampToValueAtTime(.05,ac.currentTime+.02);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.5);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.55)};
+$('snd').addEventListener('click',e=>{initAudio();soundOn=!soundOn;e.currentTarget.setAttribute('aria-pressed',soundOn);e.currentTarget.textContent=soundOn?'Sound on':'Sound off';if(ac&&ac.state==='suspended')ac.resume();setStatic(stat)});
+
+/* ---------- static noise ---------- */
+const nx=noise.getContext('2d'),img=nx.createImageData(160,100);let stat=0,raf=0;
+const paint=()=>{const d=img.data;for(let i=0;i<d.length;i+=4){const v=Math.random()*255;d[i]=v;d[i+1]=v*.85;d[i+2]=v;d[i+3]=255}nx.putImageData(img,0,0);raf=stat>0.02?requestAnimationFrame(paint):0};
+const setStatic=v=>{stat=v;noise.style.opacity=(v*.9).toFixed(2);srch.style.opacity=v>.55?1:0;view.style.opacity=(1-v*.85).toFixed(2);view.style.filter=v>.05?`blur(${(v*3).toFixed(1)}px)`:'none';if(v>0.02&&!raf)raf=requestAnimationFrame(paint);if(ng&&ac)ng.gain.setTargetAtTime(soundOn?v*.12:0,ac.currentTime,.03)};
+
+/* ---------- tuning ---------- */
+let freq=88.4,cur=-1,anim=0;
+const nearest=f=>S.reduce((b,s,i)=>Math.abs(s.f-f)<Math.abs(S[b].f-f)?i:b,0);
+const render=i=>{if(i===cur)return;cur=i;const s=S[i];view.innerHTML=s.h();view.scrollTop=0;sn.textContent=s.n;for(const a of scale.querySelectorAll('a'))a.classList.toggle('on',+a.dataset.i===i);for(const b of pre.children)b.classList.toggle('on',+b.dataset.i===i);try{history.replaceState(null,'','#'+s.id)}catch(e){}bind(i);chime()};
+const update=()=>{freq=Math.min(MAX,Math.max(MIN,freq));fq.textContent=freq.toFixed(1);needle.style.left=pct(freq)+'%';pt.parentElement.style.transform=`rotate(${(freq-MIN)/(MAX-MIN)*300-150}deg)`;knob.setAttribute('aria-valuenow',freq.toFixed(1));knob.setAttribute('aria-valuetext',freq.toFixed(1)+' FM');
+ const i=nearest(freq),dist=Math.abs(S[i].f-freq),strength=Math.max(0,1-dist/0.9);setStatic(Math.min(1,(1-strength)*1.15));led.classList.toggle('on',strength>.6);sig.forEach((b,k)=>b.classList.toggle('on',strength>k*.25+.05));if(strength>.45)render(i)};
+const tuneTo=(target,dur=650)=>{cancelAnimationFrame(anim);const from=freq,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/dur),e=k<.5?2*k*k:1-(-2*k+2)**2/2;freq=from+(target-from)*e;update();if(k<1)anim=requestAnimationFrame(step)};if(matchMedia('(prefers-reduced-motion: reduce)').matches){freq=target;update()}else anim=requestAnimationFrame(step)};
+const snap=()=>tuneTo(S[nearest(freq)].f,280);
+
+/* knob drag (rotate) */
+let drag=null;
+knob.addEventListener('pointerdown',e=>{cancelAnimationFrame(anim);const r=knob.getBoundingClientRect();drag={cx:r.left+r.width/2,cy:r.top+r.height/2,a:Math.atan2(e.clientY-(r.top+r.height/2),e.clientX-(r.left+r.width/2))};knob.setPointerCapture(e.pointerId)});
+knob.addEventListener('pointermove',e=>{if(!drag)return;const a=Math.atan2(e.clientY-drag.cy,e.clientX-drag.cx);let d=a-drag.a;if(d>Math.PI)d-=2*Math.PI;if(d<-Math.PI)d+=2*Math.PI;drag.a=a;freq+=d*180/Math.PI*(MAX-MIN)/300;update()});
+const end=()=>{if(drag){drag=null;snap()}};
+knob.addEventListener('pointerup',end);knob.addEventListener('pointercancel',end);
+let wt=0;knob.addEventListener('wheel',e=>{e.preventDefault();cancelAnimationFrame(anim);freq+=(e.deltaY>0?1:-1)*.15;update();clearTimeout(wt);wt=setTimeout(snap,260)},{passive:false});
+/* dragging along the dial scale also tunes */
+scale.addEventListener('click',e=>{const a=e.target.closest('a');e.preventDefault();if(a){tuneTo(S[+a.dataset.i].f);return}const r=scale.getBoundingClientRect();const f=MIN+((e.clientX-r.left)/r.width*100-4)/92*(MAX-MIN);tuneTo(f,300);setTimeout(snap,340)});
+pre.addEventListener('click',e=>{const b=e.target.closest('button');if(b)tuneTo(S[+b.dataset.i].f)});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight'||e.key==='ArrowUp'&&e.target===knob){e.preventDefault();tuneTo(S[Math.min(S.length-1,nearest(freq)+1)].f)}else if(e.key==='ArrowLeft'||e.key==='ArrowDown'&&e.target===knob){e.preventDefault();tuneTo(S[Math.max(0,nearest(freq)-1)].f)}else if(/^[1-6]$/.test(e.key)){tuneTo(S[+e.key-1].f)}});
+
+/* per-station behaviour */
+function bind(i){
+ if(S[i].id==='projects'){const shelf=$('shelf'),slot=$('slot'),info=$('info');
+  const load=k=>{const p=P[k];for(const b of shelf.children)b.setAttribute('aria-pressed',+b.dataset.i===k);
+   slot.innerHTML=`<div class="cas playing" style="background:${p.c}"><div class="lt"><span>${k%2?'SIDE B':'SIDE A'} · ${esc(p.k)}</span><span>▶ playing</span></div><h3>${esc(p.n)}</h3><div class="win"><span class="reel"></span><s></s><span class="reel"></span></div></div>`;
+   info.innerHTML=`<p>${esc(p.d)}</p><div class="tags">${p.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div>${p.u?`<a class="go" href="${p.u}" style="margin-top:12px">View code ↗</a>`:'<p style="color:#a594c6;font-size:14px;margin-top:10px">Private repository</p>'}`;chime()};
+  shelf.addEventListener('click',e=>{const b=e.target.closest('.tp');if(b)load(+b.dataset.i)});load(0)}
+ if(S[i].id==='contact'){const cp=$('copy');cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('himapenumarthi@gmail.com');cp.textContent='Copied ✓'}catch(e){cp.textContent='Select the address above'}setTimeout(()=>cp.textContent='Copy email',2200)})}
+}
+
+/* start: hash station, else About */
+const start=()=>{const h=location.hash.slice(1),k=S.findIndex(s=>s.id===h);const i=k<0?0:k;freq=i===0?MIN:S[i].f-1.2;update();tuneTo(S[i].f,900)};
+addEventListener('hashchange',()=>{const k=S.findIndex(s=>s.id===location.hash.slice(1));if(k>=0&&k!==cur)tuneTo(S[k].f)});
+start();
+}
+</script>
 </body>
 </html>
